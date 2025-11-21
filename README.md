@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Investment Calculator
 
 A small React app that calculates yearly investment growth based on an initial investment, annual contributions, expected return rate, and duration.
@@ -69,3 +70,7 @@ If you'd like, I can:
 - Tweak the flow diagram styling.
 
 Tell me which you'd like next.
+=======
+# investment-calculator
+Simple investment calculator (React) — calculates future value with recurring investments
+>>>>>>> 8a1c97cba93f335c27aa5a7b099ee644e718d9d6
